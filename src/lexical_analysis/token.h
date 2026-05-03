@@ -1,0 +1,28 @@
+#ifndef TOKEN_H
+#define TOKEN_H
+
+typedef enum {
+  TOKEN_HEADING1,
+  TOKEN_HEADING2,
+  TOKEN_HEADING3,
+  TOKEN_HEADING4,
+  TOKEN_PARAGRAPH,
+  TOKEN_LINEBREAK,
+  TOKEN_BOLD,
+  TOKEN_ITALIC,
+  TOKEN_BLOCKQUOTE,
+  TOKEN_LIST_UNORDERED,
+  TOKEN_LIST_ORDERED,
+  TOKEN_CODE,
+  TOKEN_LINK,
+  TOKEN_IMAGE,
+  TOKEN_UNKNOWN
+} TokenType;
+
+typedef struct Token {
+  TokenType type;
+  char* value;
+  int length;
+} Token;
+
+#endif
